@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Digital Risk Academy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f7f7f7;
+color:#222;
+line-height:1.6;
+}
+
+/* CONTAINER */
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:#000;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+color:white;
+font-size:22px;
+font-weight:600;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+margin-left:30px;
+font-weight:500;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#ff7a00;
+}
+
+.btn{
+background:#ff7a00;
+color:white;
+padding:10px 22px;
+border-radius:25px;
+text-decoration:none;
+font-size:14px;
+}
+
+/* SUB BANNER */
+
+/* HERO / SUB BANNER */
+
+.sub-banner{
+
+height:380px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+background:
+linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.8)),
+url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d");
+
+background-size:cover;
+background-position:center;
+
+text-align:center;
+color:white;
+
+border-bottom:4px solid #ff7a00;
+
+padding:40px;
+
+}
+
+.banner-content{
+max-width:900px;
+}
+
+.banner-content h1{
+font-size:48px;
+font-weight:600;
+margin-bottom:15px;
+}
+
+.banner-content p{
+font-size:16px;
+color:#ddd;
+}
+
+.banner-content h1{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.banner-content p{
+font-size:14px;
+color:#ddd;
+}
+
+/* STATS */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+padding:60px 10%;
+}
+
+.stat{
+background:white;
+padding:30px;
+text-align:center;
+border-radius:12px;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+
+.stat h2{
+color:#ff7a00;
+font-size:32px;
+margin-bottom:5px;
+}
+
+/* SECTION */
+
+.section{
+padding:70px 10%;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+font-size:30px;
+}
+
+/* STORY */
+
+.story{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.story img{
+width:100%;
+border-radius:12px;
+}
+
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+border:1px solid #eee;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+/* UNIVERSITIES */
+
+.universities{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.uni{
+border-radius:12px;
+overflow:hidden;
+position:relative;
+color:white;
+}
+
+.uni img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.uni-content{
+position:absolute;
+top:0;
+left:0;
+right:0;
+bottom:0;
+background:rgba(0,0,0,0.5);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+/* TEAM */
+
+.team{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+text-align:center;
+}
+
+.member{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.member img{
+width:90px;
+height:90px;
+border-radius:50%;
+margin-bottom:10px;
+}
+
+/* CTA */
+
+.cta{
+background:white;
+padding:60px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.cta h2{
+margin-bottom:15px;
+}
+
+.cta-buttons a{
+margin:10px;
+padding:12px 28px;
+border-radius:6px;
+text-decoration:none;
+font-weight:500;
+}
+
+.primary{
+background:#ff7a00;
+color:white;
+}
+
+.secondary{
+border:2px solid #ff7a00;
+color:#ff7a00;
+}
+
+/* FOOTER */
+
+footer{
+background:#000;
+color:#aaa;
+padding:70px 10%;
+margin-top:80px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:40px;
+}
+
+footer h4{
+color:white;
+margin-bottom:15px;
+}
+
+footer a{
+display:block;
+color:#aaa;
+text-decoration:none;
+margin-bottom:8px;
+}
+
+footer a:hover{
+color:#ff7a00;
+}
+
+.copyright{
+text-align:center;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div class="logo">Digital Risk Academy</div>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Courses</a>
+<a href="#">Research</a>
+<a href="#">Impact</a>
+</div>
+
+<a class="btn">Enroll Now</a>
+
+</div>
+
+<!-- SUB BANNER -->
+
+<section class="sub-banner">
+
+<div class="banner-content">
+
+<h1>The Academy Difference</h1>
+<p>Built by practitioners. Validated by academia. Driven by excellence</p>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<div class="stats">
+
+<div class="stat">
+<h2>92%</h2>
+<p>Graduate Career Progression</p>
+</div>
+
+<div class="stat">
+<h2>20+</h2>
+<p>Years Faculty Experience</p>
+</div>
+
+<div class="stat">
+<h2>50+</h2>
+<p>Corporate Partners</p>
+</div>
+
+<div class="stat">
+<h2>3</h2>
+<p>University Partnerships</p>
+</div>
+
+</div>
+
+<!-- STORY -->
+
+<section class="section">
+
+<div class="container story">
+
+<div>
+
+<h2>Our Story</h2>
+
+<p>
+Digital Risk Academy was born from a frustration shared by leaders in technology.
+Traditional education often fails to prepare professionals for real-world cyber
+and digital risk challenges.
+</p>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df">
+
+</div>
+
+</section>
+
+<!-- UNIQUE -->
+
+<section class="section">
+
+<div class="container">
+
+<h2>What Makes IDR Unique</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Learn From C-Suite Leaders</h3>
+<p>Courses delivered by CISOs, CTOs and industry practitioners.</p>
+</div>
+
+<div class="card">
+<h3>Academic Partnerships</h3>
+<p>Strategic collaboration with leading universities.</p>
+</div>
+
+<div class="card">
+<h3>Operational Readiness</h3>
+<p>Real-world cybersecurity scenarios and enterprise labs.</p>
+</div>
+
+<div class="card">
+<h3>Career Pipeline</h3>
+<p>Direct placement opportunities with corporate partners.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- UNIVERSITIES -->
+
+<section class="section">
+
+<div class="container">
+
+<h2>Academic Rigour Meets Industry Reality</h2>
+
+<div class="universities">
+
+<div class="uni">
+<img src="https://images.unsplash.com/photo-1581091215367-59ab6e1d9e36">
+<div class="uni-content">
+<h3>Imperial College London</h3>
+<p>AI Governance Research</p>
+</div>
+</div>
+
+<div class="uni">
+<img src="https://images.unsplash.com/photo-1562774053-701939374585">
+<div class="uni-content">
+<h3>Royal Holloway</h3>
+<p>Cybersecurity Programs</p>
+</div>
+</div>
+
+<div class="uni">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+<div class="uni-content">
+<h3>UCL</h3>
+<p>Risk Management Frameworks</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TEAM -->
+
+<section class="section">
+
+<div class="container">
+
+<h2>Leadership Team</h2>
+
+<div class="team">
+
+<div class="member">
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+<h4>Dr. James Mitchell</h4>
+<p>Founder & Chief Innovation Officer</p>
+</div>
+
+<div class="member">
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+<h4>Prof. Sarah Williams</h4>
+<p>Academic Director</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="section">
+
+<div class="container">
+
+<div class="cta">
+
+<h2>Join the Next Generation of Digital Leaders</h2>
+
+<p>Advance your career with world-class digital risk training.</p>
+<br>
+<div class="cta-buttons">
+
+<a class="primary">Explore Academy Programmes</a>
+<a class="secondary">Request Consultation</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h4>Learn</h4>
+<a href="#">Academy</a>
+<a href="#">Courses</a>
+<a href="#">Training</a>
+</div>
+
+<div>
+<h4>Services</h4>
+<a href="#">Digital Risk Advisory</a>
+<a href="#">Cyber Resilience</a>
+<a href="#">AI Risk</a>
+</div>
+
+<div>
+<h4>About</h4>
+<a href="#">Leadership</a>
+<a href="#">Partners</a>
+<a href="#">Research</a>
+</div>
+
+<div>
+<h4>Community</h4>
+<a href="#">Social Impact</a>
+<a href="#">Blog</a>
+<a href="#">Testimonials</a>
+</div>
+
+</div>
+
+<div class="copyright">
+
+© 2026 Digital Risk Academy. All Rights Reserved.
+
+</div>
+
+</footer>
+
+</body>
+</html>

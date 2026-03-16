@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Services | Digital Risk Academy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f6f6f6;
+color:#222;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:#000;
+}
+
+.logo{
+color:white;
+font-weight:600;
+font-size:22px;
+}
+
+.nav-links a{
+color:white;
+margin-left:30px;
+text-decoration:none;
+}
+
+.nav-links a:hover{
+color:#ff7a00;
+}
+
+.btn{
+background:#ff7a00;
+color:white;
+padding:9px 20px;
+border-radius:20px;
+text-decoration:none;
+}
+
+/* BANNER */
+
+.banner{
+
+height:380px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+
+background-size:cover;
+background-position:center;
+
+color:white;
+}
+
+.banner h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.banner p{
+max-width:700px;
+margin:auto;
+color:#ddd;
+}
+
+/* SERVICES */
+
+.section{
+padding:80px 10%;
+}
+
+.services-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:35px;
+
+}
+
+.service-card{
+
+background:white;
+padding:35px;
+border-radius:12px;
+border:1px solid #eee;
+
+box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+.service-card:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.icon{
+
+width:55px;
+height:55px;
+
+background:#ff7a00;
+
+border-radius:10px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+color:white;
+font-size:24px;
+
+margin-bottom:15px;
+
+}
+
+.service-card h3{
+margin-bottom:10px;
+}
+
+.service-card p{
+font-size:14px;
+color:#666;
+margin-bottom:15px;
+}
+
+/* TAGS */
+
+.tags span{
+
+display:inline-block;
+
+border:1px solid #4f6fff;
+
+color:#4f6fff;
+
+font-size:12px;
+
+padding:6px 12px;
+
+border-radius:20px;
+
+margin-right:8px;
+margin-top:8px;
+
+}
+
+/* BUTTON */
+
+.service-btn{
+
+display:inline-block;
+margin-top:18px;
+
+background:#ff7a00;
+color:white;
+
+padding:10px 18px;
+
+border-radius:25px;
+
+text-decoration:none;
+
+font-size:14px;
+
+}
+
+/* CTA */
+
+.cta{
+
+background:#ececec;
+
+padding:70px 10%;
+
+text-align:center;
+
+}
+
+.cta h2{
+margin-bottom:10px;
+}
+
+.cta p{
+color:#555;
+margin-bottom:20px;
+}
+
+.cta-btn{
+
+background:#ff7a00;
+color:white;
+
+padding:12px 25px;
+
+border-radius:25px;
+
+text-decoration:none;
+
+}
+
+/* FOOTER */
+
+footer{
+
+background:#000;
+
+color:#bbb;
+
+padding:60px 10%;
+
+}
+
+.footer-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+gap:40px;
+
+}
+
+footer h4{
+color:white;
+margin-bottom:10px;
+}
+
+footer a{
+
+display:block;
+color:#bbb;
+text-decoration:none;
+
+margin-bottom:6px;
+
+}
+
+footer a:hover{
+color:#ff7a00;
+}
+
+.copyright{
+
+text-align:center;
+margin-top:30px;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div class="logo">Digital Risk Academy</div>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Courses</a>
+<a href="#">Research</a>
+<a href="#">Impact</a>
+</div>
+
+<a class="btn">Enroll Now</a>
+
+</div>
+
+<!-- BANNER -->
+
+<section class="banner">
+
+<div>
+
+<h1>Our Services Overview</h1>
+
+<p>
+Strategic cybersecurity solutions designed for executive leadership and
+organizational resilience. We deliver frameworks that protect and accelerate
+digital transformation.
+</p>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="section">
+
+<div class="services-grid">
+
+<!-- SERVICE 1 -->
+
+<div class="service-card">
+
+<div class="icon">🛡</div>
+
+<h3>Digital Risk Advisory</h3>
+
+<p>
+Strategic risk assessment and governance frameworks for executive decision-making.
+</p>
+
+<div class="tags">
+
+<span>Risk Management</span>
+<span>Governance</span>
+<span>Compliance</span>
+
+</div>
+
+<a class="service-btn">Explore Advisory</a>
+
+</div>
+
+<!-- SERVICE 2 -->
+
+<div class="service-card">
+
+<div class="icon">🔒</div>
+
+<h3>Cyber Resilience</h3>
+
+<p>
+Security operations and incident response capabilities designed to protect
+critical business functions.
+</p>
+
+<div class="tags">
+
+<span>NIST CSF</span>
+<span>NCSC CAF</span>
+<span>ISO 27001</span>
+
+</div>
+
+<a class="service-btn">Learn About Resilience</a>
+
+</div>
+
+<!-- SERVICE 3 -->
+
+<div class="service-card">
+
+<div class="icon">🤖</div>
+
+<h3>AI Risk</h3>
+
+<p>
+Strategic AI governance frameworks for responsible artificial intelligence deployment.
+</p>
+
+<div class="tags">
+
+<span>AI Governance</span>
+<span>DORA</span>
+<span>Ethics Framework</span>
+
+</div>
+
+<a class="service-btn">Explore AI Solutions</a>
+
+</div>
+
+<!-- SERVICE 4 -->
+
+<div class="service-card">
+
+<div class="icon">📈</div>
+
+<h3>Professional Development</h3>
+
+<p>
+Executive-focused cybersecurity leadership programmes designed for career acceleration.
+</p>
+
+<div class="tags">
+
+<span>Leadership</span>
+<span>Training</span>
+<span>Certification</span>
+
+</div>
+
+<a class="service-btn">View Development</a>
+
+</div>
+
+<!-- SERVICE 5 -->
+
+<div class="service-card">
+
+<div class="icon">📋</div>
+
+<h3>Audit & Assurance</h3>
+
+<p>
+Independent validation of cybersecurity controls and regulatory compliance frameworks.
+</p>
+
+<div class="tags">
+
+<span>ISO 27001</span>
+<span>SOC 2</span>
+<span>Independent Assessment</span>
+
+</div>
+
+<a class="service-btn">Learn About Audit</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+<h2>Ready to Transform Your Digital Risk Strategy?</h2>
+
+<p>
+Connect with our strategic advisors to accelerate your cybersecurity maturity.
+</p>
+
+<a class="cta-btn">Schedule Consultation</a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h4>Learn</h4>
+<a>Academy</a>
+<a>Courses</a>
+<a>Training</a>
+</div>
+
+<div>
+<h4>Services</h4>
+<a>Digital Risk Advisory</a>
+<a>Cyber Resilience</a>
+<a>AI Risk</a>
+</div>
+
+<div>
+<h4>About</h4>
+<a>Our Story</a>
+<a>Leadership</a>
+<a>Partners</a>
+</div>
+
+<div>
+<h4>Community</h4>
+<a>Research</a>
+<a>Blog</a>
+<a>Testimonials</a>
+</div>
+
+</div>
+
+<div class="copyright">
+
+© 2026 Digital Risk Academy
+
+</div>
+
+</footer>
+
+</body>
+</html>

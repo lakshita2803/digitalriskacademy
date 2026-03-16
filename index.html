@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Institute of Digital Risk</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f6f9;
+color:#111;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:#000;
+position:sticky;
+top:0;
+z-index:1000;
+border-bottom:2px solid #ff7a00;
+}
+
+.logo{
+font-size:22px;
+font-weight:600;
+color:white;
+letter-spacing:.5px;
+}
+
+.nav-links a{
+margin-left:30px;
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#ff7a00;
+}
+
+/* HERO */
+
+.hero{
+
+height:70vh;
+
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.8)),
+url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d");
+
+background-size:cover;
+background-position:center;
+
+color:white;
+padding:20px;
+
+}
+
+.hero h1{
+font-size:52px;
+margin-bottom:20px;
+font-weight:700;
+}
+
+.hero p{
+max-width:720px;
+margin:auto;
+font-size:18px;
+color:#ddd;
+margin-bottom:35px;
+}
+
+.hero-buttons a{
+padding:14px 34px;
+border-radius:6px;
+text-decoration:none;
+font-weight:600;
+margin:10px;
+transition:.3s;
+}
+
+.btn-primary{
+background:#ff7a00;
+color:white;
+}
+
+.btn-primary:hover{
+background:#e56700;
+}
+
+.btn-outline{
+border:2px solid #ff7a00;
+color:#ff7a00;
+}
+
+.btn-outline:hover{
+background:#ff7a00;
+color:white;
+}
+
+/* SECTION */
+
+.section{
+padding:90px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:36px;
+margin-bottom:15px;
+}
+
+.section-sub{
+text-align:center;
+color:#666;
+margin-bottom:60px;
+}
+
+/* CARDS */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+
+background:white;
+padding:30px;
+border-radius:12px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+transition:.3s;
+
+border-top:4px solid #ff7a00;
+
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.card h3{
+margin-bottom:12px;
+font-size:20px;
+}
+
+.card p{
+font-size:14px;
+color:#666;
+}
+
+/* PROGRAM SECTION */
+
+.program{
+
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1551434678-e076c223a692");
+
+background-size:cover;
+background-position:center;
+
+color:white;
+
+border-radius:12px;
+
+padding:70px;
+text-align:center;
+
+}
+
+.program h2{
+font-size:34px;
+margin-bottom:15px;
+}
+
+.program p{
+color:#ddd;
+margin-bottom:25px;
+}
+
+/* STATS */
+
+.stats{
+
+background:#000;
+color:white;
+
+display:flex;
+justify-content:space-around;
+
+padding:80px 10%;
+
+flex-wrap:wrap;
+
+}
+
+.stat{
+text-align:center;
+}
+
+.stat h2{
+font-size:42px;
+color:#ff7a00;
+}
+
+.stat p{
+color:#ccc;
+}
+
+/* RESEARCH */
+
+.article{
+
+background:white;
+border-radius:12px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+overflow:hidden;
+
+transition:.3s;
+
+}
+
+.article:hover{
+transform:translateY(-6px);
+}
+
+.article img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.article-content{
+padding:20px;
+}
+
+.article-content h3{
+margin-bottom:10px;
+font-size:18px;
+}
+
+.article-content p{
+font-size:14px;
+color:#666;
+}
+
+/* FOOTER */
+
+.footer{
+
+background:#000;
+color:#aaa;
+
+padding:70px 10%;
+
+}
+
+.footer-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+gap:40px;
+
+}
+
+.footer h4{
+color:white;
+margin-bottom:15px;
+}
+
+.footer a{
+
+display:block;
+text-decoration:none;
+color:#aaa;
+
+margin-bottom:10px;
+
+}
+
+.footer a:hover{
+color:#ff7a00;
+}
+
+.footer-bottom{
+
+text-align:center;
+margin-top:40px;
+font-size:14px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div class="logo">Digital Risk Academy</div>
+
+<div class="nav-links">
+
+<a href="#">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="courses.html">Courses</a>
+<a href="research.html">Research</a>
+<a href="impact.html">Impact</a>
+
+</div>
+
+</div>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<h1>Leadership is transmitted, not taught.</h1>
+
+<p>
+We forge strategic leaders capable of securing the digital future through advanced training in Cybersecurity, Data and AI Risk Governance.
+</p>
+
+<div class="hero-buttons">
+
+<a href="academy.html" class="btn-primary">The Academy</a>
+
+<a href="services.html" class="btn-outline">Advisory Services</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MANDATE -->
+
+<section class="section">
+
+<h2 class="section-title">Our Mandate</h2>
+
+<p class="section-sub">
+We operate across integrated pillars creating a closed-loop ecosystem of talent, strategy and impact.
+</p>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Talent Acceleration</h3>
+
+<p>Practitioner-led programmes that develop leaders in digital risk and governance.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Advisory Services</h3>
+
+<p>Strategic extension of executive teams with digital risk leadership expertise.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Professional Development</h3>
+
+<p>Continuous learning aligned to emerging technologies and cyber regulations.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Social Impact</h3>
+
+<p>Expanding access to digital opportunities through education and mentorship.</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROGRAM -->
+
+<section class="section">
+
+<div class="program">
+
+<h2>Executive Leadership Programme</h2>
+
+<p>Crisis management, board communication and cyber leadership for modern executives.</p>
+
+<a class="btn-primary" href="#">View Course Details</a>
+
+</div>
+
+</section>
+
+
+<!-- STATS -->
+
+<section class="stats">
+
+<div class="stat">
+<h2>92%</h2>
+<p>Career progression</p>
+</div>
+
+<div class="stat">
+<h2>50+</h2>
+<p>Research papers</p>
+</div>
+
+<div class="stat">
+<h2>20+</h2>
+<p>Policy collaborations</p>
+</div>
+
+</section>
+
+
+<!-- RESEARCH -->
+
+<section class="section">
+
+<h2 class="section-title">Research & Thought Leadership</h2>
+
+<div class="grid">
+
+<div class="article">
+
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+
+<div class="article-content">
+
+<h3>The Evolution of CISO Leadership</h3>
+
+<p>How regulatory frameworks are reshaping cyber leadership.</p>
+
+</div>
+
+</div>
+
+
+<div class="article">
+
+<img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31">
+
+<div class="article-content">
+
+<h3>DORA Compliance Framework</h3>
+
+<p>Strategies for financial institutions implementing resilience.</p>
+
+</div>
+
+</div>
+
+
+<div class="article">
+
+<img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b">
+
+<div class="article-content">
+
+<h3>ISO 27001 Implementation</h3>
+
+<p>Step-by-step roadmap for enterprise security transformation.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="footer-grid">
+
+<div>
+
+<h4>Learn</h4>
+
+<a href="#">Academy</a>
+<a href="#">Courses</a>
+<a href="#">Corporate Training</a>
+
+</div>
+
+<div>
+
+<h4>Services</h4>
+
+<a href="#">Digital Risk Advisory</a>
+<a href="#">Cyber Resilience</a>
+<a href="#">AI Governance</a>
+
+</div>
+
+<div>
+
+<h4>About</h4>
+
+<a href="#">Leadership</a>
+<a href="#">Research</a>
+<a href="#">Partners</a>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+© 2026 Digital Risk Academy. All Rights Reserved.
+
+</div>
+
+</footer>
+
+</body>
+<script>
+
+/* SMOOTH SCROLL FOR NAV LINKS */
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+link.addEventListener('click', function(e){
+
+if(this.hash !== ""){
+e.preventDefault()
+
+const target = document.querySelector(this.hash)
+
+target.scrollIntoView({
+behavior: "smooth"
+})
+}
+
+})
+})
+
+
+
+/* SCROLL REVEAL ANIMATION */
+
+const revealElements = document.querySelectorAll('.card, .article, .program')
+
+const observer = new IntersectionObserver(entries => {
+
+entries.forEach(entry => {
+
+if(entry.isIntersecting){
+entry.target.style.opacity = 1
+entry.target.style.transform = "translateY(0)"
+}
+
+})
+
+})
+
+revealElements.forEach(el => {
+
+el.style.opacity = 0
+el.style.transform = "translateY(40px)"
+el.style.transition = "all 0.8s ease"
+
+observer.observe(el)
+
+})
+
+
+
+/* ANIMATED STATS COUNTER */
+
+const counters = document.querySelectorAll('.stat h2')
+
+counters.forEach(counter => {
+
+const updateCounter = () => {
+
+const target = +counter.innerText.replace('+','').replace('%','')
+const current = +counter.getAttribute('data-count') || 0
+
+const increment = target / 80
+
+if(current < target){
+
+counter.setAttribute('data-count', current + increment)
+
+counter.innerText = Math.ceil(current + increment)
+
+setTimeout(updateCounter, 30)
+
+}else{
+
+counter.innerText = counter.innerText.includes('%')
+? target + "%"
+: counter.innerText.includes('+')
+? target + "+"
+: target
+
+}
+
+}
+
+updateCounter()
+
+})
+
+
+
+/* SCROLL TO TOP BUTTON */
+
+const topBtn = document.createElement("button")
+
+topBtn.innerText = "↑"
+topBtn.style.position = "fixed"
+topBtn.style.bottom = "30px"
+topBtn.style.right = "30px"
+topBtn.style.padding = "12px 16px"
+topBtn.style.fontSize = "18px"
+topBtn.style.border = "none"
+topBtn.style.borderRadius = "6px"
+topBtn.style.background = "#ff7a00"
+topBtn.style.color = "white"
+topBtn.style.cursor = "pointer"
+topBtn.style.display = "none"
+
+document.body.appendChild(topBtn)
+
+window.addEventListener("scroll", () => {
+
+if(window.scrollY > 400){
+topBtn.style.display = "block"
+}else{
+topBtn.style.display = "none"
+}
+
+})
+
+topBtn.addEventListener("click", () => {
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+})
+
+})
+
+
+
+/* ACTIVE NAV HIGHLIGHT */
+
+const sections = document.querySelectorAll("section")
+
+window.addEventListener("scroll", () => {
+
+let current = ""
+
+sections.forEach(section => {
+
+const sectionTop = section.offsetTop - 200
+
+if(scrollY >= sectionTop){
+current = section.getAttribute("id")
+}
+
+})
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+link.classList.remove("active")
+
+if(link.getAttribute("href") == "#" + current){
+link.classList.add("active")
+}
+
+})
+
+})
+
+</script>
+</html>

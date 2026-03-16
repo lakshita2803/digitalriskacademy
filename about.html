@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About | Digital Risk Academy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f5f5;
+color:#222;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:#000;
+}
+
+.logo{
+color:#fff;
+font-size:22px;
+font-weight:600;
+}
+
+.nav-links a{
+color:#fff;
+margin-left:28px;
+text-decoration:none;
+font-weight:500;
+}
+
+.nav-links a:hover{
+color:#ff7a00;
+}
+
+.btn{
+background:#ff7a00;
+color:white;
+padding:9px 20px;
+border-radius:22px;
+text-decoration:none;
+}
+
+/* HERO */
+
+.hero{
+
+height:280px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+text-align:center;
+
+color:white;
+
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+
+background-size:cover;
+background-position:center;
+
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero p{
+max-width:650px;
+margin:auto;
+color:#ddd;
+}
+
+/* SECTION */
+
+.section{
+padding:80px 10%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+}
+
+.section-title h2{
+font-size:30px;
+margin-bottom:8px;
+}
+
+/* STORY */
+
+.story{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.story img{
+width:100%;
+border-radius:10px;
+}
+
+/* PARTNERS */
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+.card{
+
+background:white;
+
+border-radius:12px;
+
+padding:30px;
+
+border:1px solid #eee;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.3s;
+}
+
+.card:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 18px 40px rgba(0,0,0,.15);
+
+}
+
+.icon{
+
+width:55px;
+height:55px;
+
+background:#ff7a00;
+
+border-radius:10px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+color:white;
+font-size:22px;
+
+margin-bottom:15px;
+
+}
+
+.badges span{
+
+display:inline-block;
+
+border:1px solid #4f6fff;
+
+color:#4f6fff;
+
+padding:5px 12px;
+
+border-radius:20px;
+
+font-size:12px;
+
+margin-top:10px;
+margin-right:6px;
+
+}
+
+/* FRAMEWORK */
+
+.framework{
+
+background:white;
+
+padding:30px;
+
+border-radius:12px;
+
+border:1px solid #eee;
+
+margin-bottom:20px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.framework h3{
+margin-bottom:10px;
+}
+
+/* OUTCOMES */
+
+.outcomes{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+}
+
+.outcome{
+
+background:white;
+
+padding:25px;
+
+border-radius:12px;
+
+border:1px solid #eee;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.stat{
+
+font-size:28px;
+
+color:#ff7a00;
+
+font-weight:600;
+
+margin-top:10px;
+
+}
+
+/* FOOTER */
+
+footer{
+
+background:#000;
+
+color:#aaa;
+
+padding:60px 10%;
+
+}
+
+.footer-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+gap:40px;
+
+}
+
+footer h4{
+color:white;
+margin-bottom:10px;
+}
+
+footer a{
+
+display:block;
+
+color:#aaa;
+
+text-decoration:none;
+
+margin-bottom:6px;
+
+}
+
+footer a:hover{
+color:#ff7a00;
+}
+
+.bottom{
+
+margin-top:30px;
+
+border-top:1px solid #333;
+
+padding-top:15px;
+
+display:flex;
+
+justify-content:space-between;
+
+flex-wrap:wrap;
+
+}
+
+.apply-btn{
+
+background:#ff7a00;
+
+color:white;
+
+padding:8px 18px;
+
+border-radius:20px;
+
+text-decoration:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div class="logo">Digital Risk Academy</div>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="services.html">Services</a>
+<a href="courses.html">Courses</a>
+<a href="research.html">Research</a>
+<a href="impact.html">Impact</a>
+</div>
+
+<a class="btn">Enroll Now</a>
+
+</div>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<h1>Accreditation & Validation</h1>
+
+<p>
+Our programmes are validated by leading academic institutions and aligned with
+globally recognised cybersecurity frameworks.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- STORY -->
+
+<section class="section">
+
+<div class="story">
+
+<div>
+
+<h2>Our Mission</h2>
+
+<p>
+Digital Risk Academy bridges the gap between academic knowledge and real-world
+cybersecurity leadership. Our programmes combine global frameworks,
+industry partnerships, and practical training environments.
+</p>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df">
+
+</div>
+
+</section>
+
+
+<!-- ACADEMIC PARTNERS -->
+
+<section class="section">
+
+<div class="section-title">
+<h2>Academic Partnerships</h2>
+<p>Validated by world-class institutions</p>
+</div>
+
+<div class="card">
+
+<h3>UK University</h3>
+
+<p>
+Strategic academic partner for curriculum design and cybersecurity research collaboration.
+</p>
+
+<div class="badges">
+
+<span>Curriculum Validation</span>
+<span>Research Collaboration</span>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- INDUSTRY PARTNERS -->
+
+<section class="section">
+
+<div class="section-title">
+<h2>Industry Partners</h2>
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<div class="icon">🏦</div>
+
+<h3>Global Financial Institutions</h3>
+
+<p>Partnerships with leading banks and financial services providers.</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">🛡</div>
+
+<h3>Cybersecurity Vendors</h3>
+
+<p>Enterprise security platforms and hands-on training environments.</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">🏛</div>
+
+<h3>Government Agencies</h3>
+
+<p>Collaboration on national cybersecurity policies and standards.</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">☁</div>
+
+<h3>Technology Platforms</h3>
+
+<p>Strategic alliances with cloud and AI platform providers.</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FRAMEWORK ALIGNMENT -->
+
+<section class="section">
+
+<div class="section-title">
+<h2>Framework Alignment</h2>
+</div>
+
+<div class="framework">
+
+<h3>NIST Cybersecurity Framework (CSF) 2.0</h3>
+
+<p>
+Complete curriculum alignment across Identify, Protect, Detect, Respond and Recover functions.
+</p>
+
+</div>
+
+<div class="framework">
+
+<h3>NCSC Cyber Assessment Framework (CAF)</h3>
+
+<p>
+Integration of NCSC CAF principles across risk management and cyber defence operations.
+</p>
+
+</div>
+
+<div class="framework">
+
+<h3>ISO 27001 Information Security Management</h3>
+
+<p>
+Practical implementation training covering governance, risk management and audits.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- OUTCOMES -->
+
+<section class="section">
+
+<div class="section-title">
+<h2>Accreditation Outcomes</h2>
+</div>
+
+<div class="outcomes">
+
+<div class="outcome">
+
+<h3>Professional Certification Ready</h3>
+
+<div class="stat">89%</div>
+
+</div>
+
+<div class="outcome">
+
+<h3>Regulatory Compliance Competent</h3>
+
+<div class="stat">100%</div>
+
+</div>
+
+<div class="outcome">
+
+<h3>Enterprise Security Leadership</h3>
+
+<div class="stat">76%</div>
+
+</div>
+
+<div class="outcome">
+
+<h3>Continuous Professional Development</h3>
+
+<div class="stat">94%</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h4>Learn</h4>
+<a>Academy</a>
+<a>Courses</a>
+<a>Corporate Training</a>
+</div>
+
+<div>
+<h4>Services</h4>
+<a>Digital Risk Advisory</a>
+<a>Cyber Resilience</a>
+<a>AI Risk</a>
+</div>
+
+<div>
+<h4>About</h4>
+<a>Leadership</a>
+<a>Accreditation</a>
+<a>Partners</a>
+</div>
+
+<div>
+<h4>Community</h4>
+<a>Research</a>
+<a>Blog</a>
+<a>Social Impact</a>
+</div>
+
+</div>
+
+<div class="bottom">
+
+<p>© 2026 Digital Risk Academy</p>
+
+<a class="apply-btn">Apply for Next Cohort</a>
+
+</div>
+
+</footer>
+
+</body>
+</html>
